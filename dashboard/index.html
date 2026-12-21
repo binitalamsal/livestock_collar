@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livestock Tracking System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+</head>
+
+<body>
+
+    <header>
+        <h2>🐄 LivestockTrack</h2>
+        <span>GPS Livestock Monitoring System</span>
+    </header>
+
+    <main>
+        <aside>
+            <h3>Dashboard</h3>
+
+            <div class="card">
+                <p>Total Animals</p>
+                <h1 id="totalAnimals">3</h1>
+            </div>
+
+            <div class="card">
+                <p>GPS Online</p>
+                <h1 id="gpsOnline">3</h1>
+            </div>
+
+            <div class="card">
+                <p>Active Alerts</p>
+                <h1 id="alerts">0</h1>
+            </div>
+
+            <h3>Animal Nodes</h3>
+            <div id="animalList"></div>
+        </aside>
+
+        <section id="map"></section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
